@@ -6,6 +6,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Zhenzhu</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Sun, 13 Dec 2026 12:27:02 +0700</pubDate>
+            <link>https://zhenzhu.app</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Zhenzhu 1.3.0
+
+Zhenzhu 1.3 adds offline Korean and Spanish dictionaries alongside Chinese and Japanese, improves vertical Japanese OCR, and adds quick reading-flow shortcuts across panels and the Dictionary workspace.
+
+## Korean & Spanish support
+
+- **Downloadable Korean & Spanish dictionaries.** Enable Korean or Spanish in onboarding or **Settings → Languages** to download offline Wiktionary packs (~English definitions).
+- **Inflection & particle lookup.** Look up conjugated Korean verbs (`먹었어요` → `먹다`), noun + particle forms (`학교에서` → `학교`), and Spanish inflections (`comí` → `comer`) directly in sentences, with speech, OCR, and separate Anki note types.
+
+## Improvements & fixes
+
+- **Vertical Japanese text (tategaki).** Snip OCR and Hover Lookup now read vertical columns — manga panels, light novels, posters — in the correct right-to-left order.
+- **Reading-flow shortcuts.** Word panels now show a `Seen N×` badge when you look up a word repeatedly (click to open History), the Dictionary workspace adds a quick **Snip screen** button, and active Free readers see clearer Pro discovery options without any changes to Free allowances.
+]]></description>
+            <enclosure url="https://github.com/minhnd-dev/zhenzhu-releases/releases/download/v1.3.0/Zhenzhu-1.3.0.dmg" length="31753932" type="application/octet-stream" sparkle:edSignature="GYJsCw/oHWWNbwWOnwtA9/5R4CsplQJIzB0gr67bP2B1e5mkiXayDvOqqjg9kRzA8P+QwxBm7p/p92fA4DPuAA=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Tue, 24 Nov 2026 12:48:39 +0700</pubDate>
             <link>https://zhenzhu.app</link>
@@ -182,6 +205,6 @@ Candidate built locally from `4b6b0a7a83cf6d786722b5e7227980477d7296a2`.
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ehUtfhdKibSoLLbR33PkpiJYBS+e/s3+TBjvlJYNnRCG8f+XuMK12/hO6yH28DaxN4WhtkRL7nsLDTu8j63PBQ==
-length: 11388
+edSignature: a6g98iWHJNwB8sgtwylduwaZnuSRs6VOccoxr8lupftqzvRDooZUgr6dblX+15CYSbQU5Y7R2aQF5ox1DtWOBg==
+length: 13310
 -->
